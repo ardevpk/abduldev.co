@@ -28,7 +28,7 @@ I also build the systems behind the phone:
 • Automation with n8n, GoHighLevel and Python. My systems have generated leads worth more than $750K for local companies.
 • AI agents and RAG for SaaS and enterprise teams.
 
-I've been a software engineer for 8 years. I worked in large companies, led engineering teams, and built products that raised $3M+ before AI could help. I've been building with LLMs since late 2022. AI speeds me up, but every line is still reviewed before it's merged.
+I've been a software engineer for 8 years. I worked in large companies, led engineering teams, and helped build Lumi AI, which raised a $3.7M seed round. I've been building with LLMs since late 2022. AI speeds me up, but every line is still reviewed before it's merged.
 
 Certified by CrewAI and LangChain Academy.
 

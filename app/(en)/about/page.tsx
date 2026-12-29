@@ -5,13 +5,13 @@ import { pageMeta, personLd } from '@/lib/seo'
 export const metadata = pageMeta({
   path: '/about',
   title: `About: ${facts.years} Years in Software, Now AI for Real Businesses`,
-  description: `Senior AI engineer with ${facts.years} years in software. Enterprise background, led engineering teams, built products that raised ${facts.raised}, LLM work since 2022.`,
+  description: `Senior AI engineer with ${facts.years} years in software. Enterprise background, led engineering teams, helped build Lumi AI (${facts.raised} seed). LLM work since 2022.`,
 })
 
 const timeline = [
   { t: 'First, plain software', d: 'Web apps, APIs and cloud infrastructure, mostly in Python and Django. Some of it inside large companies, some for startups.' },
-  { t: 'Then teams and scale', d: `I led engineers and helped build products that raised ${facts.raised}. We scaled them before AI could write a line for us.` },
-  { t: 'Late 2022, ChatGPT', d: 'I started using AI to build faster, then to build new things: agents, search over company documents, AI features in SaaS products.' },
+  { t: 'Then teams and scale', d: 'I led engineers and scaled products before AI could write a line for us.' },
+  { t: 'Late 2022, ChatGPT', d: `I started using AI to build faster, then to build new things: agents, search over company documents, AI features in SaaS products. One of them, Lumi AI, raised a ${facts.raised} seed round.` },
   { t: 'Now, businesses with phones ringing', d: `Voice agents for ${facts.clinics} clinics and ${facts.trades} construction and auto repair companies. Internal tools for local teams in Indiana and Pittsburgh.` },
 ]
 

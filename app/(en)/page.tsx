@@ -52,7 +52,7 @@ export default function Home() {
       <section className="wrap section split">
         <h2>Before the AI part</h2>
         <div className="prose">
-          <p>I’ve been a software engineer for {facts.years} years. I worked in large companies, led engineering teams, and built products that raised {facts.raised}.</p>
+          <p>I’ve been a software engineer for {facts.years} years. I worked in large companies, led engineering teams, and helped build Lumi AI, which raised a {facts.raised} seed round.</p>
           <p>When ChatGPT arrived in late 2022, I started building with it. First to ship faster, then to put AI inside the products themselves.</p>
           <p>Today I mostly help local businesses in Indiana, Pittsburgh and across the US and Canada. Same engineering, but now I hear from the person whose day got easier.</p>
           <p><Link href="/about">More about me</Link></p>

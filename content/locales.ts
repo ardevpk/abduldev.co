@@ -46,7 +46,7 @@ export const locales: Record<string, Locale> = {
     ],
     aboutTitle: 'Erfahrung',
     about: [
-      'Ich habe in großen Unternehmen gearbeitet, Entwicklerteams geleitet und an Produkten mitgebaut, die über 3 Millionen US-Dollar eingesammelt haben.',
+      'Ich habe in großen Unternehmen gearbeitet, Entwicklerteams geleitet und Lumi AI mitentwickelt, das eine Seed-Runde über 3,7 Millionen US-Dollar abgeschlossen hat.',
       'Mit Sprachmodellen arbeite ich seit Ende 2022. KI beschleunigt meine Arbeit, aber jede Zeile Code wird vor dem Merge geprüft.',
     ],
     contactTitle: 'Welche Aufgabe kostet Ihr Team die meiste Zeit?',
@@ -79,7 +79,7 @@ export const locales: Record<string, Locale> = {
     ],
     aboutTitle: '経歴',
     about: [
-      '大企業での開発やエンジニアチームのリーダーを経験し、300万ドル以上を調達した製品の開発にも携わりました。',
+      '大企業での開発やエンジニアチームのリーダーを経験し、シードラウンドで370万ドルを調達したLumi AIの開発にも携わりました。',
       '2022年末から大規模言語モデルを使った開発に取り組んでいます。AIで開発を速めつつ、すべてのコードをマージ前にレビューしています。',
     ],
     contactTitle: '一番時間がかかっている作業は何ですか？',
@@ -112,7 +112,7 @@ export const locales: Record<string, Locale> = {
     ],
     aboutTitle: '经验',
     about: [
-      '我曾在大型企业工作，带领过工程师团队，参与开发的产品累计融资超过 300 万美元。',
+      '我曾在大型企业工作，带领过工程师团队，并参与开发了完成 370 万美元种子轮融资的 Lumi AI。',
       '我从 2022 年底开始使用大语言模型进行开发。AI 让开发更快，但每一行代码在合并前都会经过审查。',
     ],
     contactTitle: '哪项工作最耗费您团队的时间？',

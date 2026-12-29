@@ -14,7 +14,8 @@ export const facts = {
   clinics: '100+',
   trades: '10+',
   leads: '$750K+',
-  raised: '$3M+',
+  raised: '$3.7M',
+  raisedSource: 'https://www.lumi-ai.com/post/lumi-ai-secures-seed-funding',
   serverCost: '$50',
 }
 

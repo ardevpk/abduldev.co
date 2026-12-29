@@ -99,6 +99,12 @@ export const work: CaseStudy[] = [
 /** Shown in the work list without a page of their own yet. */
 export const alsoWorked = [
   {
+    name: 'Lumi AI, supply chain analytics',
+    meta: 'SaaS, seed round announced March 2025',
+    short: `I helped build Lumi AI, which lets companies ask questions of their supply chain data in plain language. It raised a ${facts.raised} seed round.`,
+    href: facts.raisedSource,
+  },
+  {
     name: 'Voice agents for the trades',
     meta: 'Construction and auto repair',
     short: `Phone agents for ${facts.trades} construction and auto repair businesses, so a job isn’t lost because everyone was working.`,
@@ -109,11 +115,5 @@ export const alsoWorked = [
     meta: 'Local companies, Indiana and Pittsburgh',
     short: `Custom CRMs and internal tools that cost about ${facts.serverCost} a month to run. The old subscriptions cost thousands of dollars a year.`,
     href: '/services/custom-crm-internal-tools',
-  },
-  {
-    name: 'Products from before the AI wave',
-    meta: 'SaaS and enterprise',
-    short: `Built and scaled software that went on to raise ${facts.raised}, back when we typed all of it ourselves.`,
-    href: '/about',
   },
 ]
